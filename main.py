@@ -3,7 +3,7 @@ from PyPDF2 import PdfWriter
 merger = PdfWriter()
 
 pdfs= []
-n = int(input("How maany pdfs you wnat to merge?\n"))
+n = int(input("How many pdfs you wnat to merge?\n"))
 
 for i in range (0,n):
     name = input(f"Enter the name of pdf {i+1} : ")
