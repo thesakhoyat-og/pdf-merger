@@ -38,4 +38,4 @@ This project was created to practice Python file handling and working with PDF f
 
 ## Author
 
-Created by Sakhoyat Hossain.
+Md Sakhoyat Hossain Siam
